@@ -1,0 +1,8 @@
+{"phase":"matched_cardinality","iteration":0,"distinct":50,"accepted":10000,"ms":1326.184,"compressedBytes":72343}
+{"phase":"matched_cardinality","iteration":0,"distinct":10000,"accepted":10000,"ms":1855.904,"compressedBytes":106830}
+{"phase":"matched_cardinality","iteration":1,"distinct":10000,"accepted":10000,"ms":955.923,"compressedBytes":106830}
+{"phase":"matched_cardinality","iteration":1,"distinct":50,"accepted":10000,"ms":602.956,"compressedBytes":72343}
+{"phase":"matched_cardinality","iteration":2,"distinct":50,"accepted":10000,"ms":567.69,"compressedBytes":72343}
+{"phase":"matched_cardinality","iteration":2,"distinct":10000,"accepted":10000,"ms":1028.14,"compressedBytes":106830}
+{"phase":"matched_cardinality","iteration":3,"distinct":10000,"accepted":10000,"ms":1066.164,"compressedBytes":106830}
+{"phase":"matched_cardinality","iteration":3,"distinct":50,"accepted":10000,"ms":643.289,"compressedBytes":72343}

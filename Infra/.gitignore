@@ -1,0 +1,8 @@
+checks/.local/
+**/.terraform/
+*.tfstate*
+*.tfvars
+*.tfplan
+.env
+*.env
+__pycache__/

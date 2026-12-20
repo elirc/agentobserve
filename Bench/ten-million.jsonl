@@ -1,0 +1,18 @@
+{"phase":"start","utc":"2026-12-19T04:40:37.940964+00:00","total":10000000,"runtime":"10.0.10","os":"Microsoft Windows NT 10.0.26300.0","logicalProcessors":8,"commitSize":1000}
+{"phase":"checkpoint","accepted":1000000,"seconds":37.231,"diskBytes":18366232}
+{"phase":"checkpoint","accepted":2000000,"seconds":77.638,"diskBytes":32743216}
+{"phase":"checkpoint","accepted":3000000,"seconds":119.777,"diskBytes":47083312}
+{"phase":"checkpoint","accepted":4000000,"seconds":166.848,"diskBytes":62525256}
+{"phase":"checkpoint","accepted":5000000,"seconds":213.692,"diskBytes":76824392}
+{"phase":"checkpoint","accepted":6000000,"seconds":270.649,"diskBytes":91148104}
+{"phase":"checkpoint","accepted":7000000,"seconds":316.114,"diskBytes":106524488}
+{"phase":"checkpoint","accepted":8000000,"seconds":355.986,"diskBytes":120831816}
+{"phase":"checkpoint","accepted":9000000,"seconds":401.257,"diskBytes":135139216}
+{"phase":"checkpoint","accepted":10000000,"seconds":433.317,"diskBytes":149430160}
+{"phase":"ingest","accepted":10000000,"usage":{"Events":10000000,"Bytes":121447148,"Series":4},"wallSeconds":433.319,"eventsPerSec":23077.678,"cpuSeconds":283.781,"meanCpuCores":0.655,"peakWorkingSetBytes":79863808,"diskBytes":149430160,"jsonEstimate":2300599800,"gzipRatioEstimate":18.943}
+{"phase":"reopen","firstReadMs":149.131,"newestTimestamp":1800009999999,"diskBytes":146243584}
+{"phase":"search","samples":40,"p50Ms":60.631,"p95Ms":162.35,"maxMs":321.731}
+{"phase":"aggregate","samples":40,"p50Ms":192.395,"p95Ms":379.715,"maxMs":437.955}
+{"phase":"cardinality","distinct":50,"offered":20000,"saved":20000,"series":50,"ms":1127.034}
+{"phase":"cardinality","distinct":20000,"offered":20000,"saved":10000,"series":10000,"ms":1210.039}
+{"phase":"burst","offered":16384,"backpressuredBatches":48,"retry":12288,"committed":16384,"drainMs":378.838,"retryMs":281.824}

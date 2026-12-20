@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Service
+metadata: {name: pulse-collector, namespace: pulse}
+spec:
+  selector: {app: pulse-collector}
+  ports:
+    - {name: otlpgrpc, port: 4317, targetPort: otlpgrpc}
+    - {name: otlphttp, port: 4318, targetPort: otlphttp}

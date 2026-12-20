@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Telemetry/Telemetry.csproj" />
+    <PackageReference Include="Confluent.Kafka" Version="2.16.0" />
+    <PackageReference Include="Npgsql" Version="10.0.3" />
+    <PackageReference Include="StackExchange.Redis" Version="2.7.27" />
+    <EmbeddedResource Include="deploy/events.sql" />
+    <EmbeddedResource Include="deploy/control.sql" />
+    <Compile Remove="checks/**/*.cs" />
+    <InternalsVisibleTo Include="Probe" />
+  </ItemGroup>
+</Project>

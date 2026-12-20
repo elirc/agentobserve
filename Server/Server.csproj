@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ServerGarbageCollection>false</ServerGarbageCollection>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../Telemetry/Telemetry.csproj"/>
+    <ProjectReference Include="../Infra/Infra.csproj"/>
+    <Content Include="../Labs/cases.json" Link="cases.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../Labs/cases.json')"/>
+    <EmbeddedResource Include="../Labs/Curriculum.md;../Labs/Exercises.md;../Labs/Interview.md;../Labs/Design.md">
+      <LogicalName>Pulse.Course.%(Filename).md</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

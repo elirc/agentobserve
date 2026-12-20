@@ -1,0 +1,46 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: pulse-collector, namespace: pulse}
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: pulse-collector}
+  template:
+    metadata:
+      labels: {app: pulse-collector}
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: collector
+          image: otel/opentelemetry-collector-contrib:0.122.1
+          args: ["--config=/etc/pulse/collector.yaml"]
+          securityContext:
+            allowPrivilegeEscalation: false
+            capabilities: {drop: ["ALL"]}
+          env:
+            - {name: PULSE_ENDPOINT, value: "http://pulse-api:5080"}
+            - name: PULSE_TOKEN
+              valueFrom:
+                secretKeyRef: {name: pulse-runtime, key: PULSE_TOKEN}
+          ports:
+            - {name: otlpgrpc, containerPort: 4317}
+            - {name: otlphttp, containerPort: 4318}
+            - {name: health, containerPort: 13133}
+          volumeMounts:
+            - {name: config, mountPath: /etc/pulse, readOnly: true}
+          resources:
+            requests: {cpu: 100m, memory: 96Mi}
+            limits: {cpu: "1", memory: 256Mi}
+          readinessProbe:
+            httpGet: {path: /, port: health}
+            periodSeconds: 5
+          livenessProbe:
+            httpGet: {path: /, port: health}
+            periodSeconds: 15
+      volumes:
+        - name: config
+          configMap: {name: pulse-collector}

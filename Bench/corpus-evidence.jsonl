@@ -1,0 +1,1 @@
+{"phase": "synthetic_corpus_generation_only", "name": "corpus.jsonl.gz", "records": 10000000, "envelopes": 30000, "logs": 6000000, "spans": 2000000, "gauges": 2000000, "wallSeconds": 118.272, "cpuSeconds": 47.891, "eventsPerSec": 84551, "rawBytes": 1604420000, "gzipBytes": 75589580, "gzipRatio": 21.225}

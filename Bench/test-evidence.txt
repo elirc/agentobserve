@@ -1,0 +1,26 @@
+PASS gzip and OTLP JSON log
+PASS duplicate suppressed
+PASS OTLP JSON span
+PASS sum, gauge and histogram conversion
+PASS hex trace correlation, severity and duration
+PASS redact credentials and PII before storage
+PASS case-insensitive tag filter
+PASS OTLP protobuf span and independent project dedup
+PASS project isolation
+PASS binary and JSON produce identical identities
+PASS deduplicated rows are counted separately from rejected data
+PASS malformed and oversize payload rejection
+PASS percentile, sum and average
+PASS exclusive upper bound, newest first and limit
+PASS partial block retention
+PASS complete block and series retention
+PASS OTLP JSON counts one rejected histogram and no incomplete histogram is stored
+PASS OTLP protobuf admits the last scalar, excludes a duplicate and rejects one histogram
+PASS 10k hourly metric series cap
+PASS usage tracks dropped normalized rows, separate from OTLP input-point counts
+PASS sampling drops spans, retains logs
+PASS sampling counter
+PASS bounded queue signals overload
+PASS queue gauges and overload counter
+PASS failed write remains retryable
+PASS failed batch does not inflate committed row totals or retain queue memory

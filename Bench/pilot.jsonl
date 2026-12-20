@@ -1,0 +1,8 @@
+{"phase":"start","utc":"2026-12-19T04:37:40.9873029+00:00","total":100000,"runtime":"10.0.10","os":"Microsoft Windows NT 10.0.26300.0","logicalProcessors":8,"commitSize":1000}
+{"phase":"ingest","accepted":100000,"usage":{"Events":100000,"Bytes":1212623,"Series":5},"wallSeconds":10.632,"eventsPerSec":9405.79,"cpuSeconds":8.797,"meanCpuCores":0.827,"peakWorkingSetBytes":76238848,"diskBytes":3979736,"jsonEstimate":23003100,"gzipRatioEstimate":18.97}
+{"phase":"reopen","firstReadMs":162.634,"newestTimestamp":1800000099999,"diskBytes":1503232}
+{"phase":"search","samples":40,"p50Ms":60.882,"p95Ms":609.25,"maxMs":727.604}
+{"phase":"aggregate","samples":40,"p50Ms":196.206,"p95Ms":423.016,"maxMs":666.331}
+{"phase":"cardinality","distinct":50,"offered":20000,"saved":20000,"series":50,"ms":1124.97}
+{"phase":"cardinality","distinct":20000,"offered":20000,"saved":10000,"series":10000,"ms":1250.808}
+{"phase":"burst","offered":16384,"backpressuredBatches":43,"retry":11008,"committed":16384,"drainMs":333.103,"retryMs":265.633}

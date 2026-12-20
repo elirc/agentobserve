@@ -1,0 +1,1 @@
+{"phase": "loopback_otlp_http_gzip", "configuration": "Release", "accepted": 100000, "requests": 300, "seconds": 21.929, "throughput": 4560.22, "exportP95Ms": 158.318, "serverCpuSeconds": 26.281, "residentAfterBytes": 122867712, "storageBytes": 1097804, "rawBytes": 16043900, "gzipBytes": 717421, "readP95Ms": {"logs": 51.944, "metrics": 470.998}}
